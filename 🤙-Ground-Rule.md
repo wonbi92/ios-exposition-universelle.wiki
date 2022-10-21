@@ -22,4 +22,4 @@ asset: 에셋 추가 혹은 에셋 수정
 >
 
 ## ✏️ Code convention
-[Code convention](https://hackmd.io/5Y5gfxEqTYq76OiqWapPjg)
+[Code convention](https://github.com/wonbi92/ios-exposition-universelle/wiki/%E2%9C%8F%EF%B8%8F-Code-convention)
