@@ -7,4 +7,4 @@
 [2. Code convention](https://github.com/wonbi92/ios-exposition-universelle/wiki/2.-Expo-Project-Code-convention)<br>
 [3. Daily Scrum](https://github.com/wonbi92/ios-exposition-universelle/wiki/3.-Daily-Scrum)<br>
 [4. Challenge](https://github.com/wonbi92/ios-exposition-universelle/wiki/4.-Challenge)<br>
-[5. Troubleshooting]()
+[5. Troubleshooting](https://github.com/wonbi92/ios-exposition-universelle/wiki/5.-Troubleshooting)
